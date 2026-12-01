@@ -1,0 +1,616 @@
+{
+  "scenarioId": "coastal-delta",
+  "scenarioTitle": "Coastal Typhoon Surge",
+  "scenarioRegion": "Delta Harbour & River Estuary · Sector 09",
+  "centerCoordinates": [
+    13.0827,
+    80.2707
+  ],
+  "lastUpdated": "2026-12-01T04:36:28.443Z",
+  "isBaselineSimulated": true,
+  "zones": [
+    {
+      "id": "zone-cd-1",
+      "name": "Harbour Tide Basin Ward 2",
+      "sector": "Sector Delta-A",
+      "coordinates": [
+        13.096,
+        80.289
+      ],
+      "radiusMeters": 1100,
+      "riskLevel": "Critical",
+      "riskScore": 94,
+      "affectedAreaKm2": 16.4,
+      "damagedBuildings": 184,
+      "floodDepthMeters": 2.8,
+      "blockedRoads": 11,
+      "populationAtRisk": 16800,
+      "waterRiseRateCmHr": 24,
+      "structuralIndex": 34,
+      "roadAccessibilityPct": 16,
+      "status": "Active",
+      "source": "Baseline Telemetry",
+      "isSimulated": true,
+      "updatedAt": "2026-12-01T04:36:28.443Z"
+    },
+    {
+      "id": "zone-cd-2",
+      "name": "Adyar Estuary South Bank",
+      "sector": "Sector Estuary-B",
+      "coordinates": [
+        13.016,
+        80.264
+      ],
+      "radiusMeters": 950,
+      "riskLevel": "High",
+      "riskScore": 79,
+      "affectedAreaKm2": 11.2,
+      "damagedBuildings": 96,
+      "floodDepthMeters": 1.7,
+      "blockedRoads": 6,
+      "populationAtRisk": 9400,
+      "waterRiseRateCmHr": 15,
+      "structuralIndex": 55,
+      "roadAccessibilityPct": 41,
+      "status": "Dispatched",
+      "source": "Baseline Telemetry",
+      "isSimulated": true,
+      "updatedAt": "2026-12-01T04:36:28.443Z"
+    },
+    {
+      "id": "zone-cd-3",
+      "name": "Central Rail & Depot Grid",
+      "sector": "Sector Metro-C",
+      "coordinates": [
+        13.081,
+        80.274
+      ],
+      "radiusMeters": 800,
+      "riskLevel": "Moderate",
+      "riskScore": 53,
+      "affectedAreaKm2": 5.6,
+      "damagedBuildings": 42,
+      "floodDepthMeters": 0.8,
+      "blockedRoads": 3,
+      "populationAtRisk": 5200,
+      "waterRiseRateCmHr": 7,
+      "structuralIndex": 74,
+      "roadAccessibilityPct": 68,
+      "status": "Active",
+      "source": "Baseline Telemetry",
+      "isSimulated": true,
+      "updatedAt": "2026-12-01T04:36:28.443Z"
+    },
+    {
+      "id": "zone-cd-4",
+      "name": "Guindy Highland Ridge",
+      "sector": "Sector West-D",
+      "coordinates": [
+        13.012,
+        80.221
+      ],
+      "radiusMeters": 750,
+      "riskLevel": "Low",
+      "riskScore": 22,
+      "affectedAreaKm2": 2.1,
+      "damagedBuildings": 9,
+      "floodDepthMeters": 0.2,
+      "blockedRoads": 1,
+      "populationAtRisk": 1450,
+      "waterRiseRateCmHr": 1,
+      "structuralIndex": 92,
+      "roadAccessibilityPct": 93,
+      "status": "Stabilized",
+      "source": "Baseline Telemetry",
+      "isSimulated": true,
+      "updatedAt": "2026-12-01T04:36:28.443Z"
+    }
+  ],
+  "hospitals": [
+    {
+      "id": "hosp-cd-1",
+      "name": "Rajiv Gandhi Emergency Command Hospital",
+      "coordinates": [
+        13.0814,
+        80.2768
+      ],
+      "totalBeds": 560,
+      "availableBeds": 92,
+      "traumaLevel": "Level I",
+      "powerStatus": "Backup Generator",
+      "helipadAvailable": true
+    },
+    {
+      "id": "hosp-cd-2",
+      "name": "Guindy Medical & Airlift Hub",
+      "coordinates": [
+        13.0155,
+        80.2185
+      ],
+      "totalBeds": 320,
+      "availableBeds": 124,
+      "traumaLevel": "Level I",
+      "powerStatus": "Grid",
+      "helipadAvailable": true
+    },
+    {
+      "id": "hosp-cd-3",
+      "name": "Royapuram Coastal Triage Station",
+      "coordinates": [
+        13.112,
+        80.293
+      ],
+      "totalBeds": 120,
+      "availableBeds": 28,
+      "traumaLevel": "Field Triage",
+      "powerStatus": "Backup Generator",
+      "helipadAvailable": false
+    }
+  ],
+  "routes": [
+    {
+      "id": "route-cd-1",
+      "name": "Inner Ring Elevated Express Corridor",
+      "fromZoneId": "zone-cd-4",
+      "toHospitalId": "hosp-cd-2",
+      "status": "Accessible",
+      "path": [
+        [
+          13.012,
+          80.221
+        ],
+        [
+          13.014,
+          80.2195
+        ],
+        [
+          13.0155,
+          80.2185
+        ]
+      ],
+      "estimatedMinutes": 8
+    },
+    {
+      "id": "route-cd-2",
+      "name": "Poonamallee Elevated Relief Route",
+      "fromZoneId": "zone-cd-3",
+      "toHospitalId": "hosp-cd-1",
+      "status": "Accessible",
+      "path": [
+        [
+          13.081,
+          80.274
+        ],
+        [
+          13.0812,
+          80.2755
+        ],
+        [
+          13.0814,
+          80.2768
+        ]
+      ],
+      "estimatedMinutes": 6
+    },
+    {
+      "id": "route-cd-3",
+      "name": "Ennore Harbour Causeway",
+      "fromZoneId": "zone-cd-1",
+      "toHospitalId": "hosp-cd-3",
+      "status": "Blocked",
+      "path": [
+        [
+          13.096,
+          80.289
+        ],
+        [
+          13.104,
+          80.291
+        ],
+        [
+          13.112,
+          80.293
+        ]
+      ],
+      "estimatedMinutes": 0,
+      "blockageReason": "Storm surge submersion (2.8m) and overturned containers"
+    },
+    {
+      "id": "route-cd-4",
+      "name": "Sardar Patel Bridge Artery",
+      "fromZoneId": "zone-cd-2",
+      "toHospitalId": "hosp-cd-2",
+      "status": "Degraded",
+      "path": [
+        [
+          13.016,
+          80.264
+        ],
+        [
+          13.0158,
+          80.242
+        ],
+        [
+          13.0155,
+          80.2185
+        ]
+      ],
+      "estimatedMinutes": 24,
+      "blockageReason": "Partial lane flooding; high-clearance vehicles only"
+    }
+  ],
+  "agents": [
+    {
+      "id": "vision",
+      "name": "Vision Agent",
+      "role": "Satellite & Drone Imagery Segmentation",
+      "status": "completed",
+      "isSimulated": true,
+      "confidence": 0.94,
+      "latencyMs": 310,
+      "summary": "Baseline optical + SAR ingestion active for Coastal Typhoon Surge.",
+      "findings": [
+        "Detected standing water boundaries across coastal and low-elevation grids.",
+        "Identified roof deformation and debris scatter along primary arterial roads."
+      ],
+      "recommendation": "Upload fresh drone reconnaissance imagery in AI Detection to refresh bounding boxes.",
+      "metrics": {
+        "FramesAnalyzed": 42,
+        "MaskPrecision": "94.2%"
+      },
+      "updatedAt": "2026-12-01T04:36:28.443Z"
+    },
+    {
+      "id": "damage",
+      "name": "Damage Agent",
+      "role": "Structural Integrity & Building Classification",
+      "status": "completed",
+      "isSimulated": true,
+      "confidence": 0.91,
+      "latencyMs": 280,
+      "summary": "Classified severe roof/facade collapses and moderate waterlogged foundations.",
+      "findings": [
+        "Clustered structural failures concentrated in Critical risk perimeter.",
+        "Load-bearing infrastructure intact on highland medical corridors."
+      ],
+      "recommendation": "Deploy structural engineers alongside Heavy Excavators to Sector A.",
+      "metrics": {
+        "SevereClass": 184,
+        "ModerateClass": 147
+      },
+      "updatedAt": "2026-12-01T04:36:28.443Z"
+    },
+    {
+      "id": "geo",
+      "name": "Geo Agent",
+      "role": "Terrain Elevation & Flood Hydrology Mapping",
+      "status": "completed",
+      "isSimulated": true,
+      "confidence": 0.96,
+      "latencyMs": 245,
+      "summary": "Correlated elevation contours with water rise velocity.",
+      "findings": [
+        "Sub-2m elevation pockets experiencing rapid 15–24 cm/hr accumulation.",
+        "Drainage bottleneck detected near estuary bridge pilings."
+      ],
+      "recommendation": "Restrict heavy ground vehicles from sub-2m contour basins.",
+      "metrics": {
+        "BasinCoverageKm2": 35.3,
+        "PeakDepthM": 2.8
+      },
+      "updatedAt": "2026-12-01T04:36:28.443Z"
+    },
+    {
+      "id": "risk",
+      "name": "Risk Agent",
+      "role": "Multi-Factor Hazard Scoring & Forecasting",
+      "status": "completed",
+      "isSimulated": true,
+      "confidence": 0.92,
+      "latencyMs": 290,
+      "summary": "Computed 4-tier severity matrix across all monitored sectors.",
+      "findings": [
+        "1 Critical sector requires immediate extraction before 6-hour flood peak.",
+        "2 communities trending toward imminent road isolation."
+      ],
+      "recommendation": "Elevate Sector A to Priority 1 evacuation triage.",
+      "metrics": {
+        "CriticalZones": 1,
+        "HighZones": 1
+      },
+      "updatedAt": "2026-12-01T04:36:28.443Z"
+    },
+    {
+      "id": "route",
+      "name": "Route Agent",
+      "role": "Accessible Corridor & Hospital Navigation",
+      "status": "completed",
+      "isSimulated": true,
+      "confidence": 0.95,
+      "latencyMs": 215,
+      "summary": "Mapped passable medical corridors bypassing flooded causeways.",
+      "findings": [
+        "Primary coastal causeway blocked by 2.8m surge and debris.",
+        "Elevated highland bypass remains open with <10 min trauma transit."
+      ],
+      "recommendation": "Route ambulances exclusively via Elevated Express and Ridge corridors.",
+      "metrics": {
+        "OpenCorridors": 2,
+        "BlockedLinks": 1
+      },
+      "updatedAt": "2026-12-01T04:36:28.443Z"
+    },
+    {
+      "id": "rescue",
+      "name": "Rescue Agent",
+      "role": "Fleet Allocation & Triage Optimization",
+      "status": "completed",
+      "isSimulated": true,
+      "confidence": 0.9,
+      "latencyMs": 260,
+      "summary": "Matched available boats, medical teams, and generators to priority wards.",
+      "findings": [
+        "16 Rescue Boats and 12 Medical Teams ready for immediate tasking.",
+        "Amphibious extraction prioritized for high-density peninsula blocks."
+      ],
+      "recommendation": "Assign 5 Rescue Boats + 3 Medical Teams to Priority 1 zone.",
+      "metrics": {
+        "ReadyUnits": 63,
+        "AvgETA": "15 min"
+      },
+      "updatedAt": "2026-12-01T04:36:28.443Z"
+    },
+    {
+      "id": "coordinator",
+      "name": "Coordinator Agent",
+      "role": "Cross-Agent Incident Command Synthesis",
+      "status": "completed",
+      "isSimulated": true,
+      "confidence": 0.93,
+      "latencyMs": 340,
+      "summary": "Unified 6-agent telemetry into synchronized command directives.",
+      "findings": [
+        "All 7 agents aligned on Priority 1 extraction and hospital load-balancing.",
+        "Air-drop & amphibious boat supply staged for imminent isolated wards."
+      ],
+      "recommendation": "Execute Priority 1 Dispatch and export GeoJSON brief for field command.",
+      "metrics": {
+        "ActiveDirectives": 4,
+        "SyncStatus": "Aligned"
+      },
+      "updatedAt": "2026-12-01T04:36:28.443Z"
+    }
+  ],
+  "isolationCommunities": [
+    {
+      "id": "iso-cd-1",
+      "communityName": "Kasimedu Fishing Peninsula",
+      "sector": "Sector Delta-A",
+      "population": 4620,
+      "coordinates": [
+        13.124,
+        80.298
+      ],
+      "roadLinksTotal": 3,
+      "roadLinksIntact": 1,
+      "bridgeIntegrityPct": 31,
+      "floodRiseCmHr": 24,
+      "powerOutageRiskPct": 89,
+      "telecomStatus": "Degraded",
+      "isolationProbabilityPct": 93,
+      "hoursUntilIsolation": 3.2,
+      "isolationStatus": "Imminent (<6h)",
+      "recommendedSupply": "Amphibious Boat",
+      "supplyDispatched": false
+    },
+    {
+      "id": "iso-cd-2",
+      "communityName": "Kotturpuram River Bend",
+      "sector": "Sector Estuary-B",
+      "population": 5890,
+      "coordinates": [
+        13.018,
+        80.247
+      ],
+      "roadLinksTotal": 4,
+      "roadLinksIntact": 2,
+      "bridgeIntegrityPct": 54,
+      "floodRiseCmHr": 15,
+      "powerOutageRiskPct": 68,
+      "telecomStatus": "Operational",
+      "isolationProbabilityPct": 76,
+      "hoursUntilIsolation": 7.8,
+      "isolationStatus": "High Risk (<12h)",
+      "recommendedSupply": "Air-Drop",
+      "supplyDispatched": false
+    },
+    {
+      "id": "iso-cd-3",
+      "communityName": "Tondiarpet Canal Ward",
+      "sector": "Sector Metro-C",
+      "population": 3180,
+      "coordinates": [
+        13.118,
+        80.278
+      ],
+      "roadLinksTotal": 3,
+      "roadLinksIntact": 2,
+      "bridgeIntegrityPct": 71,
+      "floodRiseCmHr": 8,
+      "powerOutageRiskPct": 42,
+      "telecomStatus": "Operational",
+      "isolationProbabilityPct": 48,
+      "hoursUntilIsolation": 16.5,
+      "isolationStatus": "Watch (<24h)",
+      "recommendedSupply": "Mobile Bridge Kit",
+      "supplyDispatched": false
+    }
+  ],
+  "resources": [
+    {
+      "id": "res-boat",
+      "type": "Rescue Boat",
+      "totalUnits": 24,
+      "availableUnits": 16,
+      "deployedUnits": 8
+    },
+    {
+      "id": "res-med",
+      "type": "Medical Team",
+      "totalUnits": 18,
+      "availableUnits": 12,
+      "deployedUnits": 6
+    },
+    {
+      "id": "res-exc",
+      "type": "Heavy Excavator",
+      "totalUnits": 12,
+      "availableUnits": 8,
+      "deployedUnits": 4
+    },
+    {
+      "id": "res-drone",
+      "type": "Drone Recon",
+      "totalUnits": 16,
+      "availableUnits": 11,
+      "deployedUnits": 5
+    },
+    {
+      "id": "res-gen",
+      "type": "Mobile Generator",
+      "totalUnits": 14,
+      "availableUnits": 9,
+      "deployedUnits": 5
+    },
+    {
+      "id": "res-water",
+      "type": "Water Purification",
+      "totalUnits": 10,
+      "availableUnits": 7,
+      "deployedUnits": 3
+    }
+  ],
+  "dispatches": [
+    {
+      "id": "disp-cd-1",
+      "zoneId": "zone-cd-1",
+      "zoneName": "Harbour Tide Basin Ward 2",
+      "priorityRank": 1,
+      "riskLevel": "Critical",
+      "urgencyScore": 96,
+      "recommendedUnits": [
+        {
+          "type": "Rescue Boat",
+          "count": 5
+        },
+        {
+          "type": "Medical Team",
+          "count": 3
+        },
+        {
+          "type": "Mobile Generator",
+          "count": 2
+        }
+      ],
+      "assignedUnits": [],
+      "etaMinutes": 15,
+      "status": "Pending",
+      "notes": "High tide storm surge isolating multi-story residential blocks.",
+      "createdAt": "2026-12-01T04:36:28.443Z"
+    },
+    {
+      "id": "disp-cd-2",
+      "zoneId": "zone-cd-2",
+      "zoneName": "Adyar Estuary South Bank",
+      "priorityRank": 2,
+      "riskLevel": "High",
+      "urgencyScore": 82,
+      "recommendedUnits": [
+        {
+          "type": "Rescue Boat",
+          "count": 3
+        },
+        {
+          "type": "Water Purification",
+          "count": 2
+        }
+      ],
+      "assignedUnits": [
+        {
+          "type": "Rescue Boat",
+          "count": 2
+        }
+      ],
+      "etaMinutes": 19,
+      "status": "En Route",
+      "notes": "Estuary overflow impacting low-lying clinics and transit lanes.",
+      "createdAt": "2026-12-01T04:36:28.443Z"
+    }
+  ],
+  "analyses": [],
+  "timeseries": [
+    {
+      "hourLabel": "-18h",
+      "floodLevelMeters": 0.62,
+      "damagedStructures": 73,
+      "activeAlerts": 3,
+      "isolatedPop": 2310
+    },
+    {
+      "hourLabel": "-15h",
+      "floodLevelMeters": 0.87,
+      "damagedStructures": 103,
+      "activeAlerts": 4,
+      "isolatedPop": 3255
+    },
+    {
+      "hourLabel": "-12h",
+      "floodLevelMeters": 1.23,
+      "damagedStructures": 146,
+      "activeAlerts": 6,
+      "isolatedPop": 4620
+    },
+    {
+      "hourLabel": "-9h",
+      "floodLevelMeters": 1.62,
+      "damagedStructures": 192,
+      "activeAlerts": 8,
+      "isolatedPop": 6090
+    },
+    {
+      "hourLabel": "-6h",
+      "floodLevelMeters": 2.02,
+      "damagedStructures": 238,
+      "activeAlerts": 10,
+      "isolatedPop": 7560
+    },
+    {
+      "hourLabel": "-3h",
+      "floodLevelMeters": 2.41,
+      "damagedStructures": 285,
+      "activeAlerts": 12,
+      "isolatedPop": 9030
+    },
+    {
+      "hourLabel": "Now",
+      "floodLevelMeters": 2.8,
+      "damagedStructures": 331,
+      "activeAlerts": 14,
+      "isolatedPop": 10500
+    },
+    {
+      "hourLabel": "+3h (Est)",
+      "floodLevelMeters": 3.14,
+      "damagedStructures": 351,
+      "activeAlerts": 16,
+      "isolatedPop": 11760
+    },
+    {
+      "hourLabel": "+6h (Est)",
+      "floodLevelMeters": 3.02,
+      "damagedStructures": 351,
+      "activeAlerts": 15,
+      "isolatedPop": 11340
+    }
+  ]
+}
